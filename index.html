@@ -1,0 +1,707 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EDUACADEMY — Online Learning Platform</title>
+  <meta name="description" content="EduAcademy — modern online learning platform offering courses in design, development, marketing, research and more.">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+
+  <style>
+    :root { --primary:#0d6efd; --muted:#6c757d; --bg:#f8f9fa }
+    body{font-family:'Poppins',sans-serif;background:var(--bg);color:#212529}
+    .topbar{background:#ffffff}
+    .brand{font-weight:700;letter-spacing:1px}
+    .hero{background:url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f') center/cover no-repeat, linear-gradient(90deg, rgba(13,110,253,0.85), rgba(0,123,255,0.75));color:#fff;background-blend-mode:overlay}
+    .card-hover{transition:all .25s}
+    .card-hover:hover{transform:translateY(-6px);box-shadow:0 10px 20px rgba(0,0,0,.08)}
+    .cat-overlay{position:absolute;inset:0;background:linear-gradient(180deg, rgba(0,0,0,.15), rgba(0,0,0,.45));display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:1rem}
+    .bg-registration{background:url('https://images.unsplash.com/photo-1521604214300-0a12301c67a9') center/cover no-repeat, linear-gradient(90deg, rgba(13,110,253,.9), rgba(0,123,255,.9));background-blend-mode:overlay;color:#fff}
+    .back-to-top{position:fixed;right:16px;bottom:16px;z-index:9999;display:none}
+    footer a{color:rgba(255,255,255,.9)}
+    .teacher-img{width:120px;height:120px;object-fit:cover}
+    .fade-height{max-height:6rem;overflow:hidden}
+    @media (max-width:992px){nav .join-now{display:none}}
+  </style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+<div class="container-fluid topbar shadow-sm d-none d-lg-block">
+  <div class="container py-3">
+    <div class="d-flex align-items-center justify-content-between">
+      <div class="d-flex align-items-center gap-3">
+        <h1 class="m-0 brand text-primary">EDU<span class="text-dark">ACADEMY</span></h1>
+        <small class="text-muted">Learn anything — anytime</small>
+      </div>
+      <div class="d-flex gap-4 align-items-center">
+        <div><i class="fa fa-map-marker-alt text-primary me-1"></i><small>97 FFF Road, Yaba</small></div>
+        <div><i class="fa fa-envelope text-primary me-1"></i><small>info@eduacademy.com</small></div>
+        <div><i class="fa fa-phone text-primary me-1"></i><small>+234 812 345 6789</small></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand brand text-primary fw-bold" href="#">EDU<span class="text-dark">ACADEMY</span></a>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#subjects">Subjects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#courses">Courses</a></li>
+        <li class="nav-item"><a class="nav-link" href="#teachers">Teachers</a></li>
+        <li class="nav-item"><a class="nav-link" href="#blog">Blog</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="d-flex ms-lg-3">
+        <button class="btn btn-outline-primary me-2" data-bs-toggle="modal" data-bs-target="#signinModal">Sign In</button>
+        <a class="btn btn-primary join-now" href="#register">Join Now</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="hero py-5">
+  <div class="container py-5">
+    <div class="row align-items-center">
+      <div class="col-lg-6 text-white">
+        <h5 class="text-uppercase" style="letter-spacing:4px;">Learn From The Best</h5>
+        <h1 class="display-5 fw-bold">Master New Skills Online</h1>
+        <p class="lead">Self-paced courses, certificates, and expert mentors.</p>
+        <div class="d-flex gap-2">
+          <a href="#courses" class="btn btn-light btn-lg">Explore Courses</a>
+          <a href="#register" class="btn btn-outline-light btn-lg">Start Free</a>
+        </div>
+      </div>
+
+      <div class="col-lg-6 mt-4 mt-lg-0">
+        <div class="row g-3">
+          <div class="col-6"><div class="card p-3 card-hover text-center"><i class="fa fa-video fa-2x text-primary"></i><h6 class="mt-2">1000+ Lessons</h6></div></div>
+          <div class="col-6"><div class="card p-3 card-hover text-center"><i class="fa fa-certificate fa-2x text-primary"></i><h6 class="mt-2">Certificates</h6></div></div>
+          <div class="col-6"><div class="card p-3 card-hover text-center"><i class="fa fa-user-friends fa-2x text-primary"></i><h6 class="mt-2">Mentors</h6></div></div>
+          <div class="col-6"><div class="card p-3 card-hover text-center"><i class="fa fa-book fa-2x text-primary"></i><h6 class="mt-2">Resources</h6></div></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- ABOUT -->
+<section id="about" class="container py-5">
+  <div class="row align-items-center">
+    <div class="col-lg-6">
+      <img data-src="https://images.unsplash.com/photo-1557682250-33bd709cbe85" alt="students learning" class="img-fluid rounded shadow lazy">
+    </div>
+    <div class="col-lg-6">
+      <h5 class="text-primary text-uppercase">About Us</h5>
+      <h2>Innovative Way to Learn</h2>
+      <p class="text-muted">EduAcademy provides curated courses taught by industry experts.</p>
+      <ul class="list-unstyled">
+        <li><i class="fa fa-check text-primary me-2"></i>Project-based learning</li>
+        <li><i class="fa fa-check text-primary me-2"></i>Mentorship & community</li>
+        <li><i class="fa fa-check text-primary me-2"></i>Certificates included</li>
+      </ul>
+      <a href="#courses" class="btn btn-primary mt-3">View Courses</a>
+    </div>
+  </div>
+</section>
+
+<!-- SUBJECTS + FILTER -->
+<section id="subjects" class="py-5 bg-white">
+  <div class="container">
+    <div class="text-center mb-4">
+      <h5 class="text-primary text-uppercase">Subjects</h5>
+      <h2>Explore Top Subjects</h2>
+    </div>
+
+    <div class="d-flex justify-content-center gap-2 mb-4">
+      <button class="btn btn-outline-primary btn-sm filter-btn active" data-filter="all">All</button>
+      <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="design">Design</button>
+      <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="development">Development</button>
+      <button class="btn btn-outline-primary btn-sm filter-btn" data-filter="marketing">Marketing</button>
+    </div>
+
+    <div class="row g-3 subject-list">
+      <div class="col-md-6 col-lg-3 subject-item" data-subject="design">
+        <div class="position-relative overflow-hidden rounded">
+          <img data-src="https://images.unsplash.com/photo-1522071820081-009f0129c71c" alt="web design" class="img-fluid lazy">
+          <a class="cat-overlay text-white" href="#courses">
+            <h4>Web Design</h4><small>205 Courses</small>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 subject-item" data-subject="development">
+        <div class="position-relative overflow-hidden rounded">
+          <img data-src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="development" class="img-fluid lazy">
+          <a class="cat-overlay text-white" href="#courses">
+            <h4>Development</h4><small>201 Courses</small>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 subject-item" data-subject="marketing">
+        <div class="position-relative overflow-hidden rounded">
+          <img data-src="https://images.unsplash.com/photo-1543269865-cbf427effbad" alt="marketing" class="img-fluid lazy">
+          <a class="cat-overlay text-white" href="#courses">
+            <h4>Marketing</h4><small>188 Courses</small>
+          </a>
+        </div>
+      </div>
+
+      <div class="col-md-6 col-lg-3 subject-item" data-subject="design">
+        <div class="position-relative overflow-hidden rounded">
+          <img data-src="https://images.unsplash.com/photo-1496307042754-b4aa456c4a2d" alt="content writing" class="img-fluid lazy">
+          <a class="cat-overlay text-white" href="#courses">
+            <h4>Content Writing</h4><small>169 Courses</small>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section id="courses" class="container py-5">
+  <div class="text-center mb-4">
+    <h5 class="text-primary text-uppercase">Courses</h5>
+    <h2>Our Popular Courses</h2>
+  </div>
+
+  <div class="row g-4 course-list">
+    <!-- course card template with data attributes for filtering -->
+    <div class="col-md-6 col-lg-4 course-item" data-subject="design">
+      <div class="card h-100 card-hover">
+        <img data-src="https://images.unsplash.com/photo-1526378728509-1a9a0a2c6f9c" class="card-img-top lazy" alt="Web Design course">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <small><i class="fa fa-users text-primary"></i> 96 Students</small>
+            <small><i class="far fa-clock text-primary"></i> 2h 30m</small>
+          </div>
+          <h5 class="card-title mt-2">Web Design for Beginners</h5>
+          <p class="text-muted">Learn HTML, CSS & JavaScript from scratch.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <div><i class="fa fa-star text-warning"></i> 4.5</div>
+          <div>
+            <strong class="me-3">$99</strong>
+            <button class="btn btn-sm btn-outline-primary enroll-btn" data-course="Web Design for Beginners">Enroll</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4 course-item" data-subject="development">
+      <div class="card h-100 card-hover">
+        <img data-src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6" class="card-img-top lazy" alt="Game Design course">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <small><i class="fa fa-users text-primary"></i> 85 Students</small>
+            <small><i class="far fa-clock text-primary"></i> 1h 30m</small>
+          </div>
+          <h5 class="card-title mt-2">Game Design & Development</h5>
+          <p class="text-muted">Learn to create simple playable games.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <div><i class="fa fa-star text-warning"></i> 4.6</div>
+          <div>
+            <strong class="me-3">$120</strong>
+            <button class="btn btn-sm btn-outline-primary enroll-btn" data-course="Game Design & Development">Enroll</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6 col-lg-4 course-item" data-subject="marketing">
+      <div class="card h-100 card-hover">
+        <img data-src="https://images.unsplash.com/photo-1519389950473-47ba0277781c" class="card-img-top lazy" alt="SEO course">
+        <div class="card-body">
+          <div class="d-flex justify-content-between">
+            <small><i class="fa fa-users text-primary"></i> 80 Students</small>
+            <small><i class="far fa-clock text-primary"></i> 1h 45m</small>
+          </div>
+          <h5 class="card-title mt-2">SEO for Beginners</h5>
+          <p class="text-muted">Learn keyword research & ranking techniques.</p>
+        </div>
+        <div class="card-footer d-flex justify-content-between align-items-center">
+          <div><i class="fa fa-star text-warning"></i> 4.4</div>
+          <div>
+            <strong class="me-3">$79</strong>
+            <button class="btn btn-sm btn-outline-primary enroll-btn" data-course="SEO for Beginners">Enroll</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- REGISTRATION -->
+<section id="register" class="py-5 bg-registration text-white">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-lg-7">
+        <h5 class="text-uppercase">Special Offer</h5>
+        <h2>30% Off For New Students</h2>
+        <p>Use code <strong>NEW30</strong> at checkout.</p>
+      </div>
+
+      <div class="col-lg-5">
+        <div class="card shadow">
+          <div class="card-body">
+            <h4>Sign Up</h4>
+
+            <form id="signupForm">
+              <input type="text" class="form-control mb-2" placeholder="Full Name" id="fullName" required>
+              <input type="email" class="form-control mb-2" placeholder="Email" id="email" required>
+
+              <select class="form-select mb-2" id="courseSelect" required>
+                <option value="">Select course</option>
+                <option value="Web Design for Beginners">Web Design</option>
+                <option value="Game Design & Development">Game Design</option>
+                <option value="SEO for Beginners">SEO</option>
+              </select>
+
+              <button type="submit" class="btn btn-primary w-100">Join & Get Discount</button>
+              <small class="text-muted d-block mt-2">We won’t share your email.</small>
+            </form>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEACHERS -->
+<section id="teachers" class="container py-5">
+  <div class="text-center mb-4">
+    <h5 class="text-primary text-uppercase">Teachers</h5>
+    <h2>Meet Our Teachers</h2>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-sm-6 col-lg-3 text-center">
+      <div class="card card-hover p-3">
+        <img data-src="https://images.unsplash.com/photo-1544005313-94ddf0286df2" alt="Taiwo Esther" class="rounded-circle mt-3 mx-auto teacher-img lazy">
+        <div class="card-body">
+          <h5>Taiwo Esther</h5>
+          <small class="text-muted">Web Designer</small>
+          <div class="mt-3">
+            <button class="btn btn-sm btn-outline-primary contact-teacher" data-name="Taiwo Esther">Contact</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3 text-center">
+      <div class="card card-hover p-3">
+        <img data-src="https://images.unsplash.com/photo-1545996124-0a5b6a0b8a2b" alt="Samuel" class="rounded-circle mt-3 mx-auto teacher-img lazy">
+        <div class="card-body">
+          <h5>Samuel Omotomi</h5>
+          <small class="text-muted">App Designer</small>
+          <div class="mt-3">
+            <button class="btn btn-sm btn-outline-primary contact-teacher" data-name="Samuel Omotomi">Contact</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3 text-center">
+      <div class="card card-hover p-3">
+        <img data-src="https://images.unsplash.com/photo-1544006659-f0b21884ce1d" alt="Nicole" class="rounded-circle mt-3 mx-auto teacher-img lazy">
+        <div class="card-body">
+          <h5>Nicole Obogo</h5>
+          <small class="text-muted">Game Designer</small>
+          <div class="mt-3">
+            <button class="btn btn-sm btn-outline-primary contact-teacher" data-name="Nicole Obogo">Contact</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-sm-6 col-lg-3 text-center">
+      <div class="card card-hover p-3">
+        <img data-src="https://images.unsplash.com/photo-1545996124-0a5b6a0b8a2b" alt="Mere" class="rounded-circle mt-3 mx-auto teacher-img lazy">
+        <div class="card-body">
+          <h5>Mere Emeka</h5>
+          <small class="text-muted">Content Writer</small>
+          <div class="mt-3">
+            <button class="btn btn-sm btn-outline-primary contact-teacher" data-name="Mere Emeka">Contact</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" class="container py-5">
+  <div class="text-center mb-4">
+    <h5 class="text-primary text-uppercase">Our Blog</h5>
+    <h2>Latest News</h2>
+  </div>
+
+  <div class="row g-4">
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img data-src="https://images.unsplash.com/photo-1507842217343-583bb7270b66" class="card-img-top lazy" alt="studying tips">
+        <div class="card-body">
+          <h5>Tips For Productive Studying</h5>
+          <small class="text-muted">Jan 01, 2025 • 5 min read</small>
+          <p class="text-muted mt-2 fade-height">Practical techniques to boost performance. <span class="dots">...</span></p>
+          <a href="#" class="stretched-link read-more">Read more</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img data-src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f" class="card-img-top lazy" alt="emerging tech">
+        <div class="card-body">
+          <h5>Emerging Tech Fields</h5>
+          <small class="text-muted">Jan 05, 2025 • 6 min read</small>
+          <p class="text-muted mt-2 fade-height">Insights into AI, web3 and data trends. <span class="dots">...</span></p>
+          <a href="#" class="stretched-link read-more">Read more</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100">
+        <img data-src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2" class="card-img-top lazy" alt="digital tools">
+        <div class="card-body">
+          <h5>Digital Tools For Learners</h5>
+          <small class="text-muted">Jan 12, 2025 • 4 min read</small>
+          <p class="text-muted mt-2 fade-height">Recommended apps and tools. <span class="dots">...</span></p>
+          <a href="#" class="stretched-link read-more">Read more</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact" class="pt-5 bg-dark text-white">
+  <div class="container pb-4">
+    <div class="row">
+      <div class="col-md-6">
+        <h5 class="text-primary">Contact</h5>
+        <p><i class="fa fa-map-marker-alt me-2"></i>97 FFF Road, Yaba</p>
+        <p><i class="fa fa-phone me-2"></i>+234 812 345 6789</p>
+        <p><i class="fa fa-envelope me-2"></i>info@eduacademy.com</p>
+      </div>
+
+      <div class="col-md-6">
+        <h5 class="text-primary">Newsletter</h5>
+        <form id="newsletterForm" class="d-flex">
+          <input type="email" class="form-control me-2" placeholder="Your email" id="newsletterEmail" required>
+          <button class="btn btn-primary">Sign Up</button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <div class="bg-black text-white-50 py-3">
+    <div class="container d-flex justify-content-between small">
+      <span>&copy; <span id="year"></span> EDUACADEMY. All rights reserved.</span>
+      <div>
+        <a href="#" class="me-2"><i class="fab fa-facebook-f"></i></a>
+        <a href="#" class="me-2"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- BACK TO TOP -->
+<button class="btn btn-primary back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+
+<!-- SIGN IN MODAL -->
+<div class="modal fade" id="signinModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Sign In</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="signinForm">
+          <input type="email" class="form-control mb-2" id="signinEmail" placeholder="Email" required>
+          <input type="password" class="form-control mb-2" id="signinPassword" placeholder="Password" required>
+          <div class="d-flex justify-content-between align-items-center">
+            <div><input type="checkbox" id="rememberMe"> <label for="rememberMe">Remember me</label></div>
+            <a href="#">Forgot?</a>
+          </div>
+          <button class="btn btn-primary w-100 mt-3">Sign In</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- CONTACT TEACHER MODAL -->
+<div class="modal fade" id="teacherModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Contact Teacher</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <form id="contactTeacherForm">
+          <input type="hidden" id="teacherName">
+          <div class="mb-2"><strong id="teacherLabel"></strong></div>
+          <input type="text" class="form-control mb-2" id="ctName" placeholder="Your name" required>
+          <input type="email" class="form-control mb-2" id="ctEmail" placeholder="Your email" required>
+          <textarea class="form-control mb-2" id="ctMessage" placeholder="Message" rows="4" required></textarea>
+          <button class="btn btn-primary w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- TOASTS -->
+<div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+  <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-header">
+      <strong class="me-auto">EduAcademy</strong>
+      <small class="text-muted">now</small>
+      <button type="button" class="btn-close ms-2 mb-1" data-bs-dismiss="toast" aria-label="Close"></button>
+    </div>
+    <div class="toast-body" id="toastBody">Hello!</div>
+  </div>
+</div>
+
+
+<!-- JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+// Utilities
+const toastEl = document.getElementById('liveToast');
+const toast = new bootstrap.Toast(toastEl);
+function showToast(message){ document.getElementById('toastBody').innerText = message; toast.show(); }
+
+// Smooth scroll for navbar & collapse on click
+document.querySelectorAll("a.nav-link").forEach(link => {
+  link.addEventListener("click", e => {
+    if(link.hash){
+      e.preventDefault();
+      document.querySelector(link.hash).scrollIntoView({behavior:"smooth"});
+      // collapse navbar on mobile
+      const nav = document.querySelector('.navbar-collapse');
+      if(nav.classList.contains('show')){
+        new bootstrap.Collapse(nav).hide();
+      }
+    }
+  });
+});
+
+// Back to top button
+const backToTop = document.getElementById("backToTop");
+window.addEventListener("scroll", () => {
+  backToTop.style.display = window.scrollY > 300 ? "block" : "none";
+  setActiveNavOnScroll();
+});
+backToTop.onclick = () => window.scrollTo({top:0, behavior:"smooth"});
+
+// Footer year
+document.getElementById("year").innerText = new Date().getFullYear();
+
+// Lazy loading images (simple intersection observer)
+document.addEventListener('DOMContentLoaded', () => {
+  const lazyImages = document.querySelectorAll('img.lazy');
+  if('IntersectionObserver' in window){
+    const imgObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if(entry.isIntersecting){
+          const img = entry.target;
+          img.src = img.dataset.src;
+          img.classList.remove('lazy');
+          obs.unobserve(img);
+        }
+      });
+    });
+    lazyImages.forEach(img => imgObserver.observe(img));
+  } else {
+    lazyImages.forEach(img => img.src = img.dataset.src);
+  }
+});
+
+// Signup form: store registrations in localStorage and apply discount
+const signupForm = document.getElementById('signupForm');
+signupForm.addEventListener('submit', function(e){
+  e.preventDefault();
+  const name = document.getElementById('fullName').value.trim();
+  const email = document.getElementById('email').value.trim();
+  const course = document.getElementById('courseSelect').value;
+  if(!name || !email || !course){ showToast('Please complete the form'); return; }
+  const regs = JSON.parse(localStorage.getItem('edu_regs')||'[]');
+  regs.push({name, email, course, date: new Date().toISOString(), promo:'NEW30'});
+  localStorage.setItem('edu_regs', JSON.stringify(regs));
+  showToast('🎉 Registration successful! 30% discount applied.');
+  this.reset();
+});
+
+// Newsletter
+const newsletterForm = document.getElementById('newsletterForm');
+newsletterForm.addEventListener('submit', function(e){
+  e.preventDefault();
+  const email = document.getElementById('newsletterEmail').value.trim();
+  if(!email){ showToast('Enter a valid email'); return; }
+  const list = JSON.parse(localStorage.getItem('edu_news')||'[]');
+  if(list.includes(email)){ showToast('You are already subscribed'); this.reset(); return; }
+  list.push(email);
+  localStorage.setItem('edu_news', JSON.stringify(list));
+  showToast('📩 You have subscribed to our newsletter!');
+  this.reset();
+});
+
+// Signin (simple local check against registrations)
+const signinForm = document.getElementById('signinForm');
+signinForm.addEventListener('submit', function(e){
+  e.preventDefault();
+  const email = document.getElementById('signinEmail').value.trim();
+  const pw = document.getElementById('signinPassword').value;
+  const regs = JSON.parse(localStorage.getItem('edu_regs')||'[]');
+  const found = regs.find(r => r.email.toLowerCase() === email.toLowerCase());
+  if(found){
+    // fake auth success
+    showToast('Welcome back, ' + (found.name.split(' ')[0] || 'Student') + '!');
+    var modal = bootstrap.Modal.getInstance(document.getElementById('signinModal'));
+    modal.hide();
+    signinForm.reset();
+  } else {
+    showToast('No account found. Please sign up first.');
+  }
+});
+
+// Enroll buttons: prefill signup form and open register section
+document.querySelectorAll('.enroll-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const course = btn.dataset.course;
+    // fill and scroll to register
+    document.getElementById('courseSelect').value = course;
+    document.querySelector('#register').scrollIntoView({behavior:'smooth'});
+    showToast('Course selected: ' + course + '. Complete sign up to get discount.');
+  });
+});
+
+// Filter subjects
+document.querySelectorAll('.filter-btn').forEach(button => {
+  button.addEventListener('click', () => {
+    document.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
+    button.classList.add('active');
+    const filter = button.dataset.filter;
+    document.querySelectorAll('.subject-item').forEach(item => {
+      if(filter === 'all' || item.dataset.subject === filter) item.style.display = '';
+      else item.style.display = 'none';
+    });
+  });
+});
+
+// Contact teacher
+document.querySelectorAll('.contact-teacher').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const name = btn.dataset.name;
+    document.getElementById('teacherName').value = name;
+    document.getElementById('teacherLabel').innerText = name;
+    new bootstrap.Modal(document.getElementById('teacherModal')).show();
+  });
+});
+
+document.getElementById('contactTeacherForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  const data = {
+    teacher: document.getElementById('teacherName').value,
+    name: document.getElementById('ctName').value,
+    email: document.getElementById('ctEmail').value,
+    message: document.getElementById('ctMessage').value,
+    date: new Date().toISOString()
+  };
+  const messages = JSON.parse(localStorage.getItem('edu_messages')||'[]');
+  messages.push(data);
+  localStorage.setItem('edu_messages', JSON.stringify(messages));
+  showToast('Message sent to ' + data.teacher + '!');
+  var modal = bootstrap.Modal.getInstance(document.getElementById('teacherModal'));
+  modal.hide();
+  this.reset();
+});
+
+// Read more for blog
+document.querySelectorAll('.read-more').forEach(link => {
+  link.addEventListener('click', (e) => {
+    e.preventDefault();
+    const p = link.closest('.card-body').querySelector('p');
+    if(p.classList.contains('fade-height')){
+      p.classList.remove('fade-height');
+      link.innerText = 'Show less';
+    } else {
+      p.classList.add('fade-height');
+      link.innerText = 'Read more';
+    }
+  });
+});
+
+// Active nav on scroll
+const sections = document.querySelectorAll('section, header');
+function setActiveNavOnScroll(){
+  let index = sections.length;
+  while(--index && window.scrollY + 120 < sections[index].offsetTop){}
+  document.querySelectorAll('.nav-link').forEach((link) => link.classList.remove('active'));
+  const id = sections[index].id;
+  const activeLink = document.querySelector('.nav-link[href="#'+id+'"]');
+  if(activeLink) activeLink.classList.add('active');
+}
+setActiveNavOnScroll();
+
+// Close any open bootstrap tooltips/modals on escape handled by bootstrap
+
+// Accessibility: enable keyboard focus styles for cards
+document.querySelectorAll('.card-hover').forEach(c=>{ c.tabIndex = 0; c.addEventListener('keypress', e=>{ if(e.key === 'Enter') c.click(); }); });
+
+// Simple data inspector: expose a function to list stored registrations in console
+window.eduAdmin = {
+  listRegistrations: () => JSON.parse(localStorage.getItem('edu_regs')||'[]'),
+  listNewsletter: () => JSON.parse(localStorage.getItem('edu_news')||'[]'),
+  listMessages: () => JSON.parse(localStorage.getItem('edu_messages')||'[]')
+};
+
+// Prevent forms from navigating away if required fields not filled
+Array.from(document.querySelectorAll('form')).forEach(form=>{
+  form.addEventListener('invalid', (e)=>{
+    e.preventDefault();
+    showToast('Please complete required fields.');
+  }, true);
+});
+
+</script>
+
+</body>
+</html>
